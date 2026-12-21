@@ -12,7 +12,7 @@ I will organize them into folders over time based on however I think is best.
 
 
 ## How to prevent rejections
-1. Watch the video on how to make a theme correctly.
+1. Watch the video on how to make a theme correctly: xxxxxxxxxx LINK HERE xxxxxxxxxxxxxxxxx
 2. Make something unique. If it looks to similar to something else I already have up: I won't allow it. Merely changing the background only is not okay. So put some effort into it.
 3. Make sure the colors you use contrast well. Example: don't use yellow text on a yellow background. The text must be visible. For that reason, I made it so you can set values based on portrait and landscape on the chance you're using a gradient. Each value you can change is fairly self explanatory based on the header it's grouped with, and the name it has. Again: watch the video for details.
 4. Make sure you do the pull request after uploading your folder and 2 sample images. If you don't, then I won't know about it.
