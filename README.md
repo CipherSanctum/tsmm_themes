@@ -34,4 +34,5 @@ I will organize them into folders over time based on however I think is best.
 
 
 ## Top themes
-- xxxxxxxxxxxxxxxx Put images of my own user created themes here when ready... Or feature them in the README within each appropriate sub folder xxxxxxxxxxxxxxxx
+- xxxxxxxxxxxxxxxx Put images of my own, and other user created themes here when ready xxxxxxxxxxxx
+- xxxxxxxxxx As more themes come in, show the names / images of the best of all here. The best of a sub folder will be demoed inside the README of that folder xxxxxxxxxxxxxxxx
