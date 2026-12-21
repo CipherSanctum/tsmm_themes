@@ -14,8 +14,7 @@ I will organize them into folders over time based on however I think is best.
 4. On this repository:
     - Add file >
     - Upload files >
-    - Drag and drop the folder you just made with the json file, and the 2 images. Nothing more should be in there
-    - Upload it.
+    - Drag and drop the folder you just made with the json file, and the 2 images. Nothing more should be in there. Then upload it.
 6. Do a pull request.
 7. I will check it out, and approve or deny with comments on what you ought to do to make it decent.
     - See the next section for how to prevent rejections.
