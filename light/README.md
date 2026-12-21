@@ -1,2 +1,2 @@
 # Light theme requirements
-- The theme must be brighter than it is darker.
+- Use colors that are more light than they are dark. Examples are the default "tsmmLightTheme", "Forest", and "Sun Rises From The East" within this folder.
