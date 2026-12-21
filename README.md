@@ -1,5 +1,5 @@
 # TSMM Themes
-A source for the best TSMM themes
+A source for the best TSMM themes.
 I will organize them into folders over time based on however I think is best.
 
 
