@@ -24,7 +24,7 @@ I will organize them into folders over time based on however I think is best.
 ## How to prevent rejections
 1. Watch the video on how to make a theme correctly: xxxxxxxxxx LINK HERE xxxxxxxxxxxxxxxxx
 2. Make something unique.
-    - If it looks to similar to something else I already have up: I won't allow it.
+    - If it looks too similar to something else I already have up: I won't allow it.
     - Merely changing the background only is not okay. So put some effort into it.
 3. Make sure the colors you use contrast well.
     - Example: don't use black text on a black background. The text must be visible.
