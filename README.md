@@ -11,7 +11,7 @@ I will organize them into folders over time based on however I think is best.
     - Only show the theme, not your entire screen.
     - Notice how you can still see the delete button at the bottom? Make sure that's visible. If it's not, then scroll that area down so the user can see it.
     - Ideally, make sure whatever music is visible on the screen is not super inappropriate. I don't care if swears or insults are in the names of the songs you have, but if it has anything against little kids *(such as promoting bad things toward them)*: you will be rejected on the spot.
-3. Put the json file and the images into a single folder.
+3. Put the json file and the images into a single folder. Name the folder like so: your_user_name_or_real_name - name_of_theme.
 4. On this repository:
     - Add file >
     - Upload files >
