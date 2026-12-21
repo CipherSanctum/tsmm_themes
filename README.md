@@ -1,4 +1,22 @@
 # TSMM Themes
 A source for the best TSMM themes
+I will organize them into folders over time based on however I think is best.
 
-========= CHANGE WHEN RDY =========
+
+## How to get your theme featured here
+1. On the Music page, and with the 3 dot dropdown at the top bar opened up for both orientations: take a screen shot of your theme in both portrait and landscape mode. See my images for a reference. Notice how you can still see the delete button at the bottom? Make sure that's visible. If it's not, just scroll down so the user can see it.
+2. Put the json file and the images into a single folder.
+3. On this repository: Add file > Upload files > drag and drop the folder you just made.
+4. Do a pull request.
+5. I will check it out, and approve or deny with comments on what you ought to do to make it decent. See the next section for how to prevent rejection.
+
+
+## How to prevent rejections
+1. Watch the video on how to make a theme correctly.
+2. Make something unique. If it looks to similar to something else I already have up: I won't allow it. Merely changing the background only is not okay. So put some effort into it.
+3. Make sure the colors you use contrast well. Example: don't use yellow text on a yellow background. The text must be visible. For that reason, I made it so you can set values based on portrait and landscape on the chance you're using a gradient. Each value you can change is fairly self explanatory based on the header it's grouped with, and the name it has. Again: watch the video for details.
+4. Make sure you do the pull request after uploading your folder and 2 sample images. If you don't, then I won't know about it.
+
+
+## Top themes
+- xxxxxxxxxxxxxxxx Put images of my own user created themes here when ready... Or feature them in the README within each appropriate sub folder xxxxxxxxxxxxxxxx
